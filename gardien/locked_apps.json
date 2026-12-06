@@ -1,0 +1,16 @@
+{
+  "block": [
+    "discord.exe",
+    "DiscordPTB.exe",
+    "DiscordCanary.exe",
+    "steam.exe",
+    "steamwebhelper.exe",
+    "eurotrucks2.exe",
+    "epicgameslauncher.exe",
+    "EpicWebHelper.exe",
+    "RiotClientServices.exe",
+    "LeagueClient.exe",
+    "MinecraftLauncher.exe",
+    "RobloxPlayerBeta.exe"
+  ]
+}
